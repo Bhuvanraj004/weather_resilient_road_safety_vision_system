@@ -1,0 +1,11 @@
+object,severity,risk_index,latitude,longitude,timestamp,status
+Pothole,Severe,0.92,10.9601,78.0765,2026-01-20 08:15:00,Pending
+Crack,Medium,0.60,10.9554,78.0821,2026-01-20 08:30:00,In Progress
+Pothole,Low,0.30,10.9502,78.0879,2026-01-20 08:45:00,Completed
+Pothole,Severe,0.88,10.9456,78.0932,2026-01-20 09:00:00,Pending
+Crack,Medium,0.55,10.9408,78.0987,2026-01-20 09:20:00,In Progress
+Pothole,Low,0.25,10.9361,78.1035,2026-01-20 09:40:00,Completed
+Pothole,Severe,0.95,10.9314,78.1089,2026-01-20 10:00:00,Pending
+Crack,Medium,0.65,10.9270,78.1136,2026-01-20 10:20:00,In Progress
+Pothole,Low,0.20,10.9235,78.1182,2026-01-20 10:40:00,Completed
+Pothole,Medium,0.70,10.9201,78.1229,2026-01-20 11:00:00,Pending
